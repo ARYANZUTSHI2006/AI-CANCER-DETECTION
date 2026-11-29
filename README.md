@@ -834,8 +834,7 @@ MIT License - See LICENSE file for details.
 ## 👥 Authors & Acknowledgments
 
 **Authors:**
-- **Sneh Gupta** - AI/ML Development, Model Training
-- **Arpit Bhardwaj** - Full-stack Development, System Integration
+- **Aryan Zutshi** - AI/ML Development, Model Training, Full-stack Development, System Integration
 
 **Course:** CSET211 - Statistical Machine Learning  
 **Institution:** Bennett University  
@@ -936,7 +935,7 @@ Always consult qualified healthcare professionals for medical advice, diagnosis,
 
 ---
 
-**Made with ❤️ by Sneh Gupta and Arpit Bhardwaj**
+**Made with ❤️ by Aryan Zutshi**
 
 **Last Updated:** November 3, 2025
 

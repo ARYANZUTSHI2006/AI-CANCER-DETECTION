@@ -2,7 +2,7 @@
 """
 AI-Based Cancer Detection from Chest X-rays
 Main entry point for training, evaluation, and inference
-Authors: Sneh Gupta and Arpit Bhardwaj
+Author: Aryan Zutshi
 Course: CSET211 - Statistical Machine Learning
 """
 

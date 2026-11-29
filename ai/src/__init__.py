@@ -2,12 +2,12 @@
 AI-Based Cancer Detection from Chest X-rays
 Source package initialization
 
-Authors: Sneh Gupta and Arpit Bhardwaj
+Author: Aryan Zutshi
 Course: CSET211 - Statistical Machine Learning
 """
 
 __version__ = "1.0.0"
-__authors__ = ["Sneh Gupta", "Arpit Bhardwaj"]
+__authors__ = ["Aryan Zutshi"]
 __course__ = "CSET211 - Statistical Machine Learning"
 
 # Core functionality imports (match actual module layout under src/)

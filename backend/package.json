@@ -14,7 +14,7 @@
     "chest-xray",
     "deep-learning"
   ],
-  "author": "Sneh Gupta and Arpit Bhardwaj",
+  "author": "Aryan Zutshi",
   "license": "MIT",
   "dependencies": {
     "cors": "^2.8.5",

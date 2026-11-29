@@ -1,7 +1,7 @@
 # AI-Based Lung Cancer Detection from Chest X-rays
 ## Comprehensive Project Overview for Faculty Presentation
 
-**Authors:** Sneh Gupta and Arpit Bhardwaj  
+**Author:** Aryan Zutshi
 **Course:** CSET211 - Statistical Machine Learning  
 **Institution:** Bennett University
 
