@@ -2,8 +2,7 @@
 
 A full-stack deep learning application for detecting cancer from chest X-ray images using PyTorch, React, and Node.js with automatic class balancing for imbalanced datasets.
 
-**Authors:** Sneh Gupta and Arpit Bhardwaj  
-**Course:** CSET211 - Statistical Machine Learning  
+**Author:** Aryan Zutshi 
 **Institution:** Bennett University
 
 ---
