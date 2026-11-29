@@ -2,8 +2,7 @@
 
 A full-stack deep learning application for detecting cancer from chest X-ray images using PyTorch, React, and Node.js with automatic class balancing for imbalanced datasets.
 
-**Author:** Aryan Zutshi 
-**Institution:** Bennett University
+**Author:** Aryan Zutshi
 
 ---
 
@@ -835,10 +834,6 @@ MIT License - See LICENSE file for details.
 
 **Authors:**
 - **Aryan Zutshi** - AI/ML Development, Model Training, Full-stack Development, System Integration
-
-**Course:** CSET211 - Statistical Machine Learning  
-**Institution:** Bennett University  
-**Supervisor:** [Dr. Nitin Arvind Shelke]
 
 **Acknowledgments:**
 - NIH Chest X-ray Dataset

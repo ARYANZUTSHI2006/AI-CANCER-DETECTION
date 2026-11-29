@@ -2,8 +2,6 @@
 ## Comprehensive Project Overview for Faculty Presentation
 
 **Author:** Aryan Zutshi
-**Course:** CSET211 - Statistical Machine Learning  
-**Institution:** Bennett University
 
 ---
 
