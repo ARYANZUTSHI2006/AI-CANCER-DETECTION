@@ -4,10 +4,10 @@ import { Heart, Github, Linkedin, Mail, Twitter } from 'lucide-react';
 
 const Footer = () => {
   const socialLinks = [
-    { icon: Github, href: 'https://github.com/Arpit-desgin', label: 'GitHub', color: 'hover:text-gray-900 dark:hover:text-white' },
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/arpit-bhardwaj-9a499631a/', label: 'LinkedIn', color: 'hover:text-blue-600' },
-    { icon: Twitter, href: '#', label: 'Twitter', color: 'hover:text-blue-400' },
-    { icon: Mail, href: '#', label: 'Email', color: 'hover:text-red-500' },
+    { icon: Github, label: 'GitHub', color: 'hover:text-gray-900 dark:hover:text-white' },
+    { icon: Linkedin, label: 'LinkedIn', color: 'hover:text-blue-600' },
+    { icon: Twitter, label: 'Twitter', color: 'hover:text-blue-400' },
+    { icon: Mail, label: 'Email', color: 'hover:text-red-500' },
   ];
 
   return (
@@ -90,9 +90,8 @@ const Footer = () => {
             <h3 className="text-lg font-bold text-gray-800 dark:text-white mb-4">Connect With Us</h3>
             <div className="flex space-x-3 mb-4">
               {socialLinks.map((social, index) => (
-                <motion.a
+                <motion.div
                   key={social.label}
-                  href={social.href}
                   initial={{ opacity: 0, scale: 0 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
@@ -100,14 +99,15 @@ const Footer = () => {
                   whileHover={{ scale: 1.2, y: -3 }}
                   whileTap={{ scale: 0.9 }}
                   className={`p-3 bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 text-gray-600 dark:text-gray-400 ${social.color} transition-all duration-300`}
+                  role="img"
                   aria-label={social.label}
                 >
                   <social.icon className="w-5 h-5" />
-                </motion.a>
+                </motion.div>
               ))}
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-400">
-              Email: bhardwajarpit507@gmail.com
+              Email: aryanzutshi0710@gmail.com
             </p>
           </motion.div>
         </div>
@@ -130,7 +130,7 @@ const Footer = () => {
             </p>
           </div>
 
-          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 md:gap-x-8">
             <motion.p
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
@@ -140,17 +140,20 @@ const Footer = () => {
               © {new Date().getFullYear()} Cancer Detection AI. All rights reserved.
               <br className="md:hidden" />
               <span className="hidden md:inline"> | </span>
-              Developed by <span className="font-semibold text-[#0077b6]">Arpit Bhardwaj</span> and <span className="font-semibold text-[#0077b6]">Sneh Gupta</span>
+              <span className="inline-block whitespace-nowrap">
+                Developed by <span className="font-semibold text-[#0077b6]">Aryan Zutshi</span>
+              </span>
             </motion.p>
 
             <motion.div
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              className="flex items-center space-x-2 text-sm text-gray-600 dark:text-gray-400"
+              className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-sm text-gray-600 dark:text-gray-400"
             >
-              <span>Made with</span>
+              <span className="whitespace-nowrap">Made with</span>
               <motion.div
+                className="shrink-0"
                 animate={{
                   scale: [1, 1.2, 1],
                 }}
@@ -162,7 +165,7 @@ const Footer = () => {
               >
                 <Heart className="w-4 h-4 text-red-500" fill="currentColor" />
               </motion.div>
-              <span>for better healthcare</span>
+              <span className="whitespace-nowrap">for better healthcare</span>
             </motion.div>
           </div>
         </motion.div>
